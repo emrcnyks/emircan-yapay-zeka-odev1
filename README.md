@@ -1,0 +1,1 @@
+# emircan-yapay-zeka-odev1
